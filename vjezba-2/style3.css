@@ -1,0 +1,254 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Barlow', sans-serif;
+  line-height: 1.6;
+  color: hsl(210, 10%, 33%);
+}
+
+h1, h2, h3, h4 {
+  font-family: 'Fraunces', serif;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.navbar {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  padding: 2rem;
+  color: white;
+}
+
+.logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  display: grid;
+  grid-auto-flow: column;
+  justify-content: end;
+  list-style: none;
+  gap: 2rem;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.contact-btn {
+  background: white;
+  color: black;
+  padding: 0.5rem 1.2rem;
+  border-radius: 25px;
+  font-family: 'Fraunces', serif;
+}
+
+
+.hero {
+  height: 100vh;
+  background: url('images/desktop/image-header.jpg') no-repeat center center/cover;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  color: white;
+  text-align: center;
+}
+
+.hero-content {
+  align-self: center;
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+
+.grid-two {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.text {
+  padding: 4rem;
+  display: grid;
+  align-content: center;
+}
+
+.image {
+  min-height: 400px;
+  background-size: cover;
+  background-position: center;
+}
+
+.link {
+  display: inline-block;
+  margin-top: 1rem;
+  text-transform: uppercase;
+  font-weight: bold;
+  font-family: 'Fraunces', serif;
+  border-bottom: 2px solid currentColor;
+}
+
+.linkb {
+  color: hsl(0, 0%, 0%);
+  text-decoration: underline yellow;
+  text-decoration-thickness: 5px;
+}
+
+.linkr {
+  color: hsl(0, 0%, 0%);
+  text-decoration: underline red;
+  text-decoration-thickness: 5px;
+}
+
+
+.grid-services {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  text-align: center;
+}
+
+.service {
+  padding: 6rem 2rem;
+  background-size: cover;
+  background-position: center;
+  color: hsl(167, 40%, 24%);
+}
+
+
+.testimonials {
+  padding: 5rem 2rem;
+  text-align: center;
+}
+
+.grid-testimonials {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 3rem;
+  margin-top: 2rem;
+}
+
+.testimonial img {
+  border-radius: 50%;
+  width: 60px;
+  margin-bottom: 1rem;
+}
+
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.gallery img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Footer */
+.footer {
+  background: hsl(168, 34%, 61%);
+  padding: 3rem 1rem;
+  text-align: center;
+}
+
+.footer-links {
+  display: grid;
+  grid-auto-flow: column;
+  justify-content: center;
+  gap: 2rem;
+  list-style: none;
+  margin: 1.5rem 0;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: hsl(167, 40%, 24%);
+}
+
+.socials img {
+  margin: 0 0.5rem;
+}
+
+
+/* Desktop navigacija */
+.nav-links {
+  display: grid;
+  grid-auto-flow: column;
+  justify-content: end;
+  list-style: none;
+  gap: 2rem;
+}
+
+.hamburger {
+  display: none;
+  cursor: pointer;
+}
+
+/* ------------------ */
+/* Mobilna verzija    */
+/* ------------------ */
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 100px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: white;
+    flex-direction: column;
+    align-items: center;
+    padding: 2rem;
+    gap: 1.5rem;
+    border-radius: 8px;
+    width: 80%;
+    max-width: 320px;
+  }
+
+  .nav-links li {
+    list-style: none;
+  }
+
+  .nav-links a {
+    color: hsl(210, 10%, 33%);
+    font-weight: bold;
+    text-decoration: none;
+    font-size: 1.2rem;
+  }
+
+  .contact-btn {
+    background: hsl(51, 100%, 49%);
+    color: black !important;
+    padding: 0.7rem 1.5rem;
+    border-radius: 25px;
+    text-transform: uppercase;
+    font-family: 'Fraunces', serif;
+  }
+
+  .hamburger {
+    display: block;
+    z-index: 1000;
+  }
+
+  /* kad je otvoren meni */
+  .nav-links.active {
+    display: flex;
+  }
+}
+
+
+
+
+
+
