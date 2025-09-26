@@ -5,29 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>Sunnyside Agency</title>
   <link rel="stylesheet" href="style3.css" />
-  <script src="main.js"></script>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@700&family=Barlow&display=swap" rel="stylesheet">
 </head>
 <body>
 
-
+  <!-- Hero section -->
   <header class="hero">
- <nav class="navbar">
-  <div class="logo">sunnyside</div>
-  <ul class="nav-links">
-    <li><a href="#">About</a></li>
-    <li><a href="#">Services</a></li>
-    <li><a href="#">Projects</a></li>
-    <li><a href="#" class="contact-btn">Contact</a></li>
-  </ul>
-
-  <!-- Hamburger -->
-  <div class="hamburger">
-    <img src="images/icon-hamburger.svg" alt="menu">
-  </div>
-</nav>
-
-
+    <nav class="navbar">
+      <div class="logo">sunnyside</div>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#">About</a></li>
+        <li><a href="#">Services</a></li>
+        <li><a href="#">Projects</a></li>
+        <li><a href="#" class="contact-btn">Contact</a></li>
+      </ul>
+      <!-- Hamburger menu button -->
+      <div class="hamburger" id="hamburger">
+        <img src="images/icon-hamburger.svg" alt="menu">
+      </div>
     </nav>
     <div class="hero-content">
       <h1>We are creatives</h1>
@@ -35,7 +30,7 @@
     </div>
   </header>
 
-  
+  <!-- Transform section -->
   <section class="grid-two">
     <div class="text">
       <h2>Transform your brand</h2>
@@ -45,7 +40,7 @@
     <div class="image" style="background-image: url('images/desktop/image-transform.jpg');"></div>
   </section>
 
- 
+  <!-- Stand out section -->
   <section class="grid-two reverse">
     <div class="image" style="background-image: url('images/desktop/image-stand-out.jpg');"></div>
     <div class="text">
@@ -55,19 +50,19 @@
     </div>
   </section>
 
-
+  <!-- Services -->
   <section class="grid-services">
     <div class="service" style="background-image: url('images/desktop/cherry.jpg');">
       <h3>Graphic Design</h3>
-      <p>Great design makes you memorable.</p>
+      <p>Great design makes you memorable. We deliver artwork that underscores your brand message and captures potential clients' attention.</p>
     </div>
     <div class="service" style="background-image: url('images/desktop/image-gallery-orange.jpg');">
       <h3>Photography</h3>
-      <p>Increase your credibility with high-quality photos.</p>
+      <p>Increase your credibility by getting the most stunning, high-quality photos that improve your business image.</p>
     </div>
   </section>
 
-  
+  <!-- Testimonials -->
   <section class="testimonials">
     <h2>Client Testimonials</h2>
     <div class="grid-testimonials">
@@ -92,14 +87,15 @@
     </div>
   </section>
 
- 
-   <section class="gallery">
+  <!-- Gallery -->
+  <section class="gallery">
     <img src="images/desktop/image-gallery-milkbottles.jpg" alt="">
     <img src="images/desktop/image-gallery-orange.jpg" alt="">
     <img src="images/desktop/image-gallery-cone.jpg" alt="">
     <img src="images/desktop/image-gallery-sugarcubes.jpg" alt="">
   </section>
-  
+
+  <!-- Footer -->
   <footer class="footer">
     <h3>sunnyside</h3>
     <ul class="footer-links">
@@ -115,5 +111,18 @@
     </div>
   </footer>
 
+  <!-- JS for mobile menu -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      const hamburger = document.getElementById("hamburger");
+      const navLinks = document.getElementById("nav-links");
+
+      hamburger.addEventListener("click", function() {
+        navLinks.classList.toggle("active");
+      });
+    });
+  </script>
+
 </body>
 </html>
+
